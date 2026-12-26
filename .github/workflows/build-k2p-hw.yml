@@ -26,7 +26,7 @@ jobs:
         cd /opt/rt-n56u/toolchain-mipsel
         sh dl_toolchain.sh
 
-    - name: Configure K2P with OC 1000MHz
+    - name: Configure K2P-USB with OC 1000MHz
       run: |
         cd /opt/rt-n56u/trunk
         cp -f configs/templates/K2P-USB.config .config
