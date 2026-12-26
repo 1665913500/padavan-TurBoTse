@@ -1,10 +1,10 @@
-name: Build K2P hanwckf OC1000
+name: Build K2P-USB hanwckf OC1000
 
 on:
   workflow_dispatch:
   push:
     paths:
-      - '.github/workflows/build-k2p-hw.yml'
+      - '.github/workflows/build-K2P-USB-hw.yml'
 
 jobs:
   build:
