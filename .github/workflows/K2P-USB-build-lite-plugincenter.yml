@@ -1,4 +1,4 @@
-name: Build K2P Lite with Plugin Center
+name: Build K2P-USB Lite with Plugin Center
 
 on:
   workflow_dispatch:
