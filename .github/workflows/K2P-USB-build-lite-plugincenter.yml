@@ -62,7 +62,7 @@ jobs:
       - name: Apply lite baseline (all swappable plugins off)
         working-directory: src
         run: |
-          CONFIGFILE=trunk/configs/templates/K2P.config
+          CONFIGFILE=trunk/configs/templates/K2P-USB.config
           ALL_PLUGINS=(VLMCSD MSD_LITE HTOP SHADOWSOCKS XRAY V2RAY TROJAN SSOBFS \
             SINGBOX NAIVEPROXY REDSOCKS SMARTDNS ADGUARDHOME DNSFORWARDER \
             TRANSMISSION TRANSMISSION_WEB_CONTROL ARIA ARIA_WEB_CONTROL \
